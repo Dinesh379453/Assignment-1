@@ -1,0 +1,198 @@
+/* Reset and base settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Charcoal black animated background */
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Dynamic cursor highlight element */
+.bg-glow {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(239, 99, 78, 0.15) 0%, rgba(212, 175, 55, 0.05) 50%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 1;
+    transition: width 0.2s, height 0.2s;
+}
+
+/* Container layout */
+.pricing-container {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+    max-width: 1100px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+}
+
+/* Card base style */
+.pricing-card {
+    background: #ffffff;
+    border: 2.5px solid #111111;
+    border-radius: 24px;
+    padding: 40px 30px;
+    width: 320px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Pro card default drop shadow */
+.pro-card {
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.15);
+}
+
+/* Golden shadow hover effect for cards */
+.pricing-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 15px 30px rgba(214, 175, 55, 0.4),
+        0 0 15px rgba(214, 175, 55, 0.2);
+}
+
+/* Most popular badge */
+.badge {
+    position: absolute;
+    top: -18px;
+    background-color: #ef634e;
+    color: #ffffff;
+    padding: 6px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 2.5px solid #111111;
+    border-radius: 8px;
+}
+
+/* Typography styles */
+.plan-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 54px;
+    font-weight: 700;
+    color: #111111;
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 16px;
+}
+
+.price .period {
+    font-size: 20px;
+    font-weight: 400;
+    color: #111111;
+    margin-left: 4px;
+}
+
+.accent-text {
+    color: #ef634e;
+}
+
+.description {
+    font-size: 15px;
+    color: #222222;
+    line-height: 1.4;
+    margin-bottom: 24px;
+    max-width: 220px;
+}
+
+/* Divider line */
+.divider {
+    width: 100%;
+    border: none;
+    border-top: 2px solid #111111;
+    margin-bottom: 24px;
+}
+
+/* Features list */
+.features-list {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 32px;
+    flex-grow: 1;
+}
+
+.features-list li {
+    font-size: 15px;
+    color: #111111;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+/* Checkmark icon wrapper */
+.checkmark {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #111111;
+    border-radius: 50%;
+    margin-right: 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Button styles */
+.btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    border: 2.5px solid #111111;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-outline {
+    background-color: #eaeaea;
+    color: #111111;
+}
+
+.btn-filled {
+    background-color: #ef634e;
+    color: #ffffff;
+}
+
+/* Subtle button hover adjustments */
+.pricing-card:hover .btn-outline {
+    background-color: #dfdfdf;
+}
+
+.pricing-card:hover .btn-filled {
+    background-color: #d8523f;
+}
